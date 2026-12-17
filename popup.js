@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const readButton = document.getElementById('read');
   const pauseButton = document.getElementById('pause');
   const resumeButton = document.getElementById('resume');
+  const stopButton = document.getElementById('stop');
   const rateInput = document.getElementById('rate');
   const rateValue = document.getElementById('rate-value');
   const voiceSelect = document.getElementById('voice');
@@ -152,4 +153,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
   pauseButton.addEventListener('click', () => chrome.tts.pause());
   resumeButton.addEventListener('click', () => chrome.tts.resume());
+  stopButton.addEventListener('click', () => chrome.tts.stop());
 });
