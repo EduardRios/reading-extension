@@ -2,7 +2,7 @@
 
 A Chrome extension that reads selected text aloud from any web page and highlights each word as it is spoken. I built it to explore accessibility and browser extensions.
 
-![The extension window with a text box, voice list, speed control and playback buttons](docs/window.png)
+![A page with the spoken word highlighted, next to the reader window](docs/window.png)
 
 ## What it does
 
